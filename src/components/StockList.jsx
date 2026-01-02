@@ -2,7 +2,6 @@ import React, {useEffect, useState} from "react";
 import Stock from "./Stock.jsx";
 import { AddStock, FetchWatchlist, RemoveStock } from "../services/supabaseWatchlistService.js";
 import Supabase from "../hooks/Supabase.js";
-import { useSession} from "@clerk/clerk-react";
 import '../App.css';
 
 export default function StockList ({userId}) {
